@@ -1,0 +1,2 @@
+testcase,optimal_cost,BPC(Lkopt),AvePC(Lkopt),AvePCGap(%),CLSuccRate(%),Best_Weight,Avg_Weight,Avg_WeightGap(%),Avg_Visited_Ratio(%),Hamilton_Rate(%),time_avg,time_best,time_worst
+att48,10628.0,11598.0,11687.8,0.7742714261079433,0.0,11598.0,11687.8,9.971772675950321,100.0,100.0,610.6249286174774,469.082364320755,712.9086110591888

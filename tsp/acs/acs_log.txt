@@ -1,0 +1,328 @@
+==== RUNNING TESTCASE: att48 ====
+Early stopped at iteration 154 (no improvement for 100 rounds)
+[att48] Trial 01: cost=11427.0, error=7.518%, time=38.5051s
+Early stopped at iteration 154 (no improvement for 100 rounds)
+[att48] Trial 02: cost=11189.0, error=5.279%, time=39.0125s
+Early stopped at iteration 124 (no improvement for 100 rounds)
+[att48] Trial 03: cost=11540.0, error=8.581%, time=30.2416s
+Early stopped at iteration 110 (no improvement for 100 rounds)
+[att48] Trial 04: cost=11662.0, error=9.729%, time=26.4727s
+Early stopped at iteration 126 (no improvement for 100 rounds)
+[att48] Trial 05: cost=11558.0, error=8.750%, time=30.6628s
+Early stopped at iteration 177 (no improvement for 100 rounds)
+[att48] Trial 06: cost=10943.0, error=2.964%, time=44.9107s
+Early stopped at iteration 122 (no improvement for 100 rounds)
+[att48] Trial 07: cost=10884.0, error=2.409%, time=40.0039s
+Early stopped at iteration 113 (no improvement for 100 rounds)
+[att48] Trial 08: cost=11274.0, error=6.078%, time=46.0462s
+Early stopped at iteration 120 (no improvement for 100 rounds)
+[att48] Trial 09: cost=11410.0, error=7.358%, time=40.6739s
+Early stopped at iteration 106 (no improvement for 100 rounds)
+[att48] Trial 10: cost=11773.0, error=10.773%, time=36.9251s
+Early stopped at iteration 129 (no improvement for 100 rounds)
+[att48] Trial 11: cost=10743.0, error=1.082%, time=39.1971s
+Early stopped at iteration 140 (no improvement for 100 rounds)
+[att48] Trial 12: cost=10879.0, error=2.362%, time=50.6749s
+Early stopped at iteration 266 (no improvement for 100 rounds)
+[att48] Trial 13: cost=11690.0, error=9.992%, time=73.9142s
+Early stopped at iteration 107 (no improvement for 100 rounds)
+[att48] Trial 14: cost=11749.0, error=10.548%, time=37.5721s
+Early stopped at iteration 104 (no improvement for 100 rounds)
+[att48] Trial 15: cost=11465.0, error=7.875%, time=27.1526s
+Early stopped at iteration 106 (no improvement for 100 rounds)
+[att48] Trial 16: cost=11727.0, error=10.341%, time=35.6804s
+Early stopped at iteration 105 (no improvement for 100 rounds)
+[att48] Trial 17: cost=11135.0, error=4.770%, time=40.4948s
+Early stopped at iteration 104 (no improvement for 100 rounds)
+[att48] Trial 18: cost=11267.0, error=6.012%, time=32.2700s
+Early stopped at iteration 146 (no improvement for 100 rounds)
+[att48] Trial 19: cost=11713.0, error=10.209%, time=39.3252s
+Early stopped at iteration 168 (no improvement for 100 rounds)
+[att48] Trial 20: cost=11459.0, error=7.819%, time=40.5752s
+==== RUNNING TESTCASE: bays29 ====
+Early stopped at iteration 119 (no improvement for 100 rounds)
+[bays29] Trial 01: cost=2030.0, error=0.495%, time=10.1612s
+Early stopped at iteration 181 (no improvement for 100 rounds)
+[bays29] Trial 02: cost=2077.0, error=2.822%, time=16.7790s
+Early stopped at iteration 138 (no improvement for 100 rounds)
+[bays29] Trial 03: cost=2085.0, error=3.218%, time=12.5920s
+Early stopped at iteration 109 (no improvement for 100 rounds)
+[bays29] Trial 04: cost=2073.0, error=2.624%, time=10.3347s
+Early stopped at iteration 109 (no improvement for 100 rounds)
+[bays29] Trial 05: cost=2088.0, error=3.366%, time=11.9552s
+Early stopped at iteration 108 (no improvement for 100 rounds)
+[bays29] Trial 06: cost=2038.0, error=0.891%, time=11.0075s
+Early stopped at iteration 107 (no improvement for 100 rounds)
+[bays29] Trial 07: cost=2045.0, error=1.238%, time=10.0995s
+Early stopped at iteration 109 (no improvement for 100 rounds)
+[bays29] Trial 08: cost=2041.0, error=1.040%, time=13.6957s
+Early stopped at iteration 114 (no improvement for 100 rounds)
+[bays29] Trial 09: cost=2045.0, error=1.238%, time=10.3195s
+Early stopped at iteration 211 (no improvement for 100 rounds)
+[bays29] Trial 10: cost=2076.0, error=2.772%, time=17.8908s
+Early stopped at iteration 170 (no improvement for 100 rounds)
+[bays29] Trial 11: cost=2041.0, error=1.040%, time=13.7656s
+Early stopped at iteration 104 (no improvement for 100 rounds)
+[bays29] Trial 12: cost=2073.0, error=2.624%, time=8.3520s
+Early stopped at iteration 114 (no improvement for 100 rounds)
+[bays29] Trial 13: cost=2041.0, error=1.040%, time=8.7460s
+Early stopped at iteration 170 (no improvement for 100 rounds)
+[bays29] Trial 14: cost=2074.0, error=2.673%, time=13.1796s
+Early stopped at iteration 139 (no improvement for 100 rounds)
+[bays29] Trial 15: cost=2036.0, error=0.792%, time=10.5775s
+Early stopped at iteration 128 (no improvement for 100 rounds)
+[bays29] Trial 16: cost=2058.0, error=1.881%, time=9.8667s
+Early stopped at iteration 110 (no improvement for 100 rounds)
+[bays29] Trial 17: cost=2058.0, error=1.881%, time=9.1110s
+Early stopped at iteration 140 (no improvement for 100 rounds)
+[bays29] Trial 18: cost=2040.0, error=0.990%, time=11.0893s
+Early stopped at iteration 106 (no improvement for 100 rounds)
+[bays29] Trial 19: cost=2048.0, error=1.386%, time=8.3462s
+Early stopped at iteration 148 (no improvement for 100 rounds)
+[bays29] Trial 20: cost=2050.0, error=1.485%, time=12.7367s
+==== RUNNING TESTCASE: berlin52 ====
+Early stopped at iteration 127 (no improvement for 100 rounds)
+[berlin52] Trial 01: cost=7919.0, error=4.999%, time=56.2445s
+Early stopped at iteration 128 (no improvement for 100 rounds)
+[berlin52] Trial 02: cost=7842.0, error=3.978%, time=46.6653s
+Early stopped at iteration 159 (no improvement for 100 rounds)
+[berlin52] Trial 03: cost=7863.0, error=4.256%, time=55.6448s
+Early stopped at iteration 337 (no improvement for 100 rounds)
+[berlin52] Trial 04: cost=7711.0, error=2.241%, time=118.4140s
+Early stopped at iteration 134 (no improvement for 100 rounds)
+[berlin52] Trial 05: cost=7895.0, error=4.680%, time=50.5596s
+Early stopped at iteration 180 (no improvement for 100 rounds)
+[berlin52] Trial 06: cost=7912.0, error=4.906%, time=57.3983s
+Early stopped at iteration 101 (no improvement for 100 rounds)
+[berlin52] Trial 07: cost=7969.0, error=5.662%, time=33.3619s
+Early stopped at iteration 112 (no improvement for 100 rounds)
+[berlin52] Trial 08: cost=7798.0, error=3.394%, time=35.0633s
+Early stopped at iteration 236 (no improvement for 100 rounds)
+[berlin52] Trial 09: cost=7845.0, error=4.018%, time=76.6630s
+Early stopped at iteration 114 (no improvement for 100 rounds)
+[berlin52] Trial 10: cost=7662.0, error=1.591%, time=38.5722s
+Early stopped at iteration 137 (no improvement for 100 rounds)
+[berlin52] Trial 11: cost=8181.0, error=8.473%, time=46.5879s
+Early stopped at iteration 124 (no improvement for 100 rounds)
+[berlin52] Trial 12: cost=7918.0, error=4.985%, time=39.2404s
+Early stopped at iteration 110 (no improvement for 100 rounds)
+[berlin52] Trial 13: cost=8018.0, error=6.311%, time=44.4846s
+Early stopped at iteration 106 (no improvement for 100 rounds)
+[berlin52] Trial 14: cost=7831.0, error=3.832%, time=34.8409s
+Early stopped at iteration 112 (no improvement for 100 rounds)
+[berlin52] Trial 15: cost=7912.0, error=4.906%, time=36.2280s
+Early stopped at iteration 130 (no improvement for 100 rounds)
+[berlin52] Trial 16: cost=7914.0, error=4.932%, time=46.9235s
+Early stopped at iteration 185 (no improvement for 100 rounds)
+[berlin52] Trial 17: cost=7792.0, error=3.315%, time=63.6223s
+Early stopped at iteration 123 (no improvement for 100 rounds)
+[berlin52] Trial 18: cost=7929.0, error=5.131%, time=39.0276s
+Early stopped at iteration 170 (no improvement for 100 rounds)
+[berlin52] Trial 19: cost=7687.0, error=1.923%, time=56.1551s
+Early stopped at iteration 145 (no improvement for 100 rounds)
+[berlin52] Trial 20: cost=7782.0, error=3.182%, time=49.2788s
+==== RUNNING TESTCASE: eil51 ====
+Early stopped at iteration 116 (no improvement for 100 rounds)
+[eil51] Trial 01: cost=465.0, error=9.155%, time=39.7224s
+Early stopped at iteration 136 (no improvement for 100 rounds)
+[eil51] Trial 02: cost=458.0, error=7.512%, time=65.7549s
+Early stopped at iteration 122 (no improvement for 100 rounds)
+[eil51] Trial 03: cost=458.0, error=7.512%, time=42.6633s
+Early stopped at iteration 142 (no improvement for 100 rounds)
+[eil51] Trial 04: cost=456.0, error=7.042%, time=47.3814s
+Early stopped at iteration 138 (no improvement for 100 rounds)
+[eil51] Trial 05: cost=461.0, error=8.216%, time=56.2173s
+Early stopped at iteration 112 (no improvement for 100 rounds)
+[eil51] Trial 06: cost=466.0, error=9.390%, time=45.3079s
+Early stopped at iteration 114 (no improvement for 100 rounds)
+[eil51] Trial 07: cost=470.0, error=10.329%, time=28.6448s
+Early stopped at iteration 105 (no improvement for 100 rounds)
+[eil51] Trial 08: cost=454.0, error=6.573%, time=25.9946s
+Early stopped at iteration 102 (no improvement for 100 rounds)
+[eil51] Trial 09: cost=468.0, error=9.859%, time=26.0766s
+Early stopped at iteration 161 (no improvement for 100 rounds)
+[eil51] Trial 10: cost=452.0, error=6.103%, time=46.9871s
+Early stopped at iteration 115 (no improvement for 100 rounds)
+[eil51] Trial 11: cost=456.0, error=7.042%, time=38.0556s
+Early stopped at iteration 131 (no improvement for 100 rounds)
+[eil51] Trial 12: cost=465.0, error=9.155%, time=31.9563s
+Early stopped at iteration 109 (no improvement for 100 rounds)
+[eil51] Trial 13: cost=468.0, error=9.859%, time=26.0169s
+Early stopped at iteration 120 (no improvement for 100 rounds)
+[eil51] Trial 14: cost=463.0, error=8.685%, time=26.9381s
+Early stopped at iteration 115 (no improvement for 100 rounds)
+[eil51] Trial 15: cost=451.0, error=5.869%, time=26.0698s
+Early stopped at iteration 129 (no improvement for 100 rounds)
+[eil51] Trial 16: cost=465.0, error=9.155%, time=28.7678s
+Early stopped at iteration 189 (no improvement for 100 rounds)
+[eil51] Trial 17: cost=447.0, error=4.930%, time=61.1071s
+Early stopped at iteration 125 (no improvement for 100 rounds)
+[eil51] Trial 18: cost=436.0, error=2.347%, time=45.0295s
+Early stopped at iteration 201 (no improvement for 100 rounds)
+[eil51] Trial 19: cost=451.0, error=5.869%, time=77.4792s
+Early stopped at iteration 151 (no improvement for 100 rounds)
+[eil51] Trial 20: cost=468.0, error=9.859%, time=65.1479s
+==== RUNNING TESTCASE: eil76 ====
+Early stopped at iteration 205 (no improvement for 100 rounds)
+[eil76] Trial 01: cost=572.0, error=6.320%, time=16.4259s
+Early stopped at iteration 151 (no improvement for 100 rounds)
+[eil76] Trial 02: cost=580.0, error=7.807%, time=12.6425s
+Early stopped at iteration 215 (no improvement for 100 rounds)
+[eil76] Trial 03: cost=565.0, error=5.019%, time=17.1706s
+Early stopped at iteration 103 (no improvement for 100 rounds)
+[eil76] Trial 04: cost=593.0, error=10.223%, time=8.5645s
+Early stopped at iteration 226 (no improvement for 100 rounds)
+[eil76] Trial 05: cost=586.0, error=8.922%, time=26.4095s
+Early stopped at iteration 109 (no improvement for 100 rounds)
+[eil76] Trial 06: cost=579.0, error=7.621%, time=12.8728s
+Early stopped at iteration 123 (no improvement for 100 rounds)
+[eil76] Trial 07: cost=580.0, error=7.807%, time=10.1883s
+Early stopped at iteration 150 (no improvement for 100 rounds)
+[eil76] Trial 08: cost=561.0, error=4.275%, time=14.0918s
+Early stopped at iteration 187 (no improvement for 100 rounds)
+[eil76] Trial 09: cost=556.0, error=3.346%, time=20.9709s
+Early stopped at iteration 108 (no improvement for 100 rounds)
+[eil76] Trial 10: cost=594.0, error=10.409%, time=12.5032s
+Early stopped at iteration 179 (no improvement for 100 rounds)
+[eil76] Trial 11: cost=568.0, error=5.576%, time=25.3727s
+Early stopped at iteration 104 (no improvement for 100 rounds)
+[eil76] Trial 12: cost=587.0, error=9.108%, time=12.5361s
+Early stopped at iteration 188 (no improvement for 100 rounds)
+[eil76] Trial 13: cost=562.0, error=4.461%, time=21.7391s
+Early stopped at iteration 105 (no improvement for 100 rounds)
+[eil76] Trial 14: cost=593.0, error=10.223%, time=12.7855s
+Early stopped at iteration 111 (no improvement for 100 rounds)
+[eil76] Trial 15: cost=571.0, error=6.134%, time=13.1493s
+Early stopped at iteration 128 (no improvement for 100 rounds)
+[eil76] Trial 16: cost=585.0, error=8.736%, time=15.0445s
+Early stopped at iteration 146 (no improvement for 100 rounds)
+[eil76] Trial 17: cost=585.0, error=8.736%, time=13.8744s
+Early stopped at iteration 195 (no improvement for 100 rounds)
+[eil76] Trial 18: cost=580.0, error=7.807%, time=14.2523s
+Early stopped at iteration 128 (no improvement for 100 rounds)
+[eil76] Trial 19: cost=579.0, error=7.621%, time=9.9006s
+Early stopped at iteration 108 (no improvement for 100 rounds)
+[eil76] Trial 20: cost=571.0, error=6.134%, time=9.0247s
+==== RUNNING TESTCASE: gr120 ====
+Early stopped at iteration 159 (no improvement for 100 rounds)
+[gr120] Trial 01: cost=8302.0, error=19.591%, time=46.1730s
+Early stopped at iteration 107 (no improvement for 100 rounds)
+[gr120] Trial 02: cost=8191.0, error=17.992%, time=33.1331s
+Early stopped at iteration 217 (no improvement for 100 rounds)
+[gr120] Trial 03: cost=8305.0, error=19.634%, time=65.5710s
+Early stopped at iteration 131 (no improvement for 100 rounds)
+[gr120] Trial 04: cost=8199.0, error=18.107%, time=45.1937s
+Early stopped at iteration 103 (no improvement for 100 rounds)
+[gr120] Trial 05: cost=8327.0, error=19.951%, time=32.6801s
+Early stopped at iteration 194 (no improvement for 100 rounds)
+[gr120] Trial 06: cost=8087.0, error=16.494%, time=60.9771s
+Early stopped at iteration 173 (no improvement for 100 rounds)
+[gr120] Trial 07: cost=8223.0, error=18.453%, time=56.3993s
+Early stopped at iteration 111 (no improvement for 100 rounds)
+[gr120] Trial 08: cost=8287.0, error=19.375%, time=35.6112s
+Early stopped at iteration 193 (no improvement for 100 rounds)
+[gr120] Trial 09: cost=8318.0, error=19.821%, time=61.5320s
+Early stopped at iteration 132 (no improvement for 100 rounds)
+[gr120] Trial 10: cost=8325.0, error=19.922%, time=42.3355s
+Early stopped at iteration 152 (no improvement for 100 rounds)
+[gr120] Trial 11: cost=7948.0, error=14.492%, time=48.8491s
+Early stopped at iteration 261 (no improvement for 100 rounds)
+[gr120] Trial 12: cost=8108.0, error=16.796%, time=75.5532s
+Early stopped at iteration 103 (no improvement for 100 rounds)
+[gr120] Trial 13: cost=8351.0, error=20.297%, time=33.0289s
+Early stopped at iteration 144 (no improvement for 100 rounds)
+[gr120] Trial 14: cost=8266.0, error=19.072%, time=44.8089s
+Early stopped at iteration 159 (no improvement for 100 rounds)
+[gr120] Trial 15: cost=8114.0, error=16.883%, time=51.6881s
+Early stopped at iteration 125 (no improvement for 100 rounds)
+[gr120] Trial 16: cost=8178.0, error=17.805%, time=28.4509s
+Early stopped at iteration 123 (no improvement for 100 rounds)
+[gr120] Trial 17: cost=8422.0, error=21.320%, time=38.4331s
+Early stopped at iteration 163 (no improvement for 100 rounds)
+[gr120] Trial 18: cost=8234.0, error=18.611%, time=50.9878s
+Early stopped at iteration 138 (no improvement for 100 rounds)
+[gr120] Trial 19: cost=8079.0, error=16.379%, time=43.6649s
+Early stopped at iteration 144 (no improvement for 100 rounds)
+[gr120] Trial 20: cost=8323.0, error=19.893%, time=44.6347s
+==== RUNNING TESTCASE: ch130 ====
+Early stopped at iteration 125 (no improvement for 100 rounds)
+[ch130] Trial 01: cost=7031.0, error=15.074%, time=32.6391s
+Early stopped at iteration 115 (no improvement for 100 rounds)
+[ch130] Trial 02: cost=6935.0, error=13.502%, time=37.4362s
+Early stopped at iteration 141 (no improvement for 100 rounds)
+[ch130] Trial 03: cost=6970.0, error=14.075%, time=39.9610s
+Early stopped at iteration 305 (no improvement for 100 rounds)
+[ch130] Trial 04: cost=6451.0, error=5.581%, time=74.3006s
+Early stopped at iteration 281 (no improvement for 100 rounds)
+[ch130] Trial 05: cost=6861.0, error=12.291%, time=69.2847s
+Early stopped at iteration 251 (no improvement for 100 rounds)
+[ch130] Trial 06: cost=6827.0, error=11.735%, time=68.9932s
+Early stopped at iteration 136 (no improvement for 100 rounds)
+[ch130] Trial 07: cost=6743.0, error=10.360%, time=50.6398s
+Early stopped at iteration 156 (no improvement for 100 rounds)
+[ch130] Trial 08: cost=6919.0, error=13.241%, time=57.8966s
+Early stopped at iteration 170 (no improvement for 100 rounds)
+[ch130] Trial 09: cost=7058.0, error=15.516%, time=62.6460s
+Early stopped at iteration 159 (no improvement for 100 rounds)
+[ch130] Trial 10: cost=6986.0, error=14.337%, time=58.0540s
+Early stopped at iteration 199 (no improvement for 100 rounds)
+[ch130] Trial 11: cost=6832.0, error=11.817%, time=72.6457s
+Early stopped at iteration 155 (no improvement for 100 rounds)
+[ch130] Trial 12: cost=6890.0, error=12.766%, time=37.7231s
+Early stopped at iteration 131 (no improvement for 100 rounds)
+[ch130] Trial 13: cost=6900.0, error=12.930%, time=42.5482s
+Early stopped at iteration 180 (no improvement for 100 rounds)
+[ch130] Trial 14: cost=6783.0, error=11.015%, time=65.2918s
+Early stopped at iteration 144 (no improvement for 100 rounds)
+[ch130] Trial 15: cost=6910.0, error=13.093%, time=52.8855s
+Early stopped at iteration 109 (no improvement for 100 rounds)
+[ch130] Trial 16: cost=7085.0, error=15.957%, time=40.1081s
+Early stopped at iteration 149 (no improvement for 100 rounds)
+[ch130] Trial 17: cost=6798.0, error=11.260%, time=55.0378s
+Early stopped at iteration 218 (no improvement for 100 rounds)
+[ch130] Trial 18: cost=6700.0, error=9.656%, time=77.8611s
+Early stopped at iteration 187 (no improvement for 100 rounds)
+[ch130] Trial 19: cost=6877.0, error=12.553%, time=64.5769s
+Early stopped at iteration 118 (no improvement for 100 rounds)
+[ch130] Trial 20: cost=7138.0, error=16.825%, time=44.3753s
+==== RUNNING TESTCASE: ch150 ====
+Early stopped at iteration 141 (no improvement for 100 rounds)
+[ch150] Trial 01: cost=7257.0, error=11.167%, time=82.8205s
+Early stopped at iteration 120 (no improvement for 100 rounds)
+[ch150] Trial 02: cost=7532.0, error=15.380%, time=152.8224s
+Early stopped at iteration 139 (no improvement for 100 rounds)
+[ch150] Trial 03: cost=7321.0, error=12.148%, time=176.8673s
+Early stopped at iteration 138 (no improvement for 100 rounds)
+[ch150] Trial 04: cost=6991.0, error=7.093%, time=165.2851s
+Early stopped at iteration 171 (no improvement for 100 rounds)
+[ch150] Trial 05: cost=7337.0, error=12.393%, time=216.1323s
+Early stopped at iteration 134 (no improvement for 100 rounds)
+[ch150] Trial 06: cost=7152.0, error=9.559%, time=169.3605s
+Early stopped at iteration 167 (no improvement for 100 rounds)
+[ch150] Trial 07: cost=7469.0, error=14.415%, time=187.6052s
+Early stopped at iteration 109 (no improvement for 100 rounds)
+[ch150] Trial 08: cost=7522.0, error=15.227%, time=136.4272s
+Early stopped at iteration 130 (no improvement for 100 rounds)
+[ch150] Trial 09: cost=7359.0, error=12.730%, time=161.0583s
+Early stopped at iteration 148 (no improvement for 100 rounds)
+[ch150] Trial 10: cost=7299.0, error=11.811%, time=155.0849s
+Early stopped at iteration 126 (no improvement for 100 rounds)
+[ch150] Trial 11: cost=7210.0, error=10.447%, time=58.3300s
+Early stopped at iteration 122 (no improvement for 100 rounds)
+[ch150] Trial 12: cost=7254.0, error=11.121%, time=55.1555s
+Early stopped at iteration 138 (no improvement for 100 rounds)
+[ch150] Trial 13: cost=7057.0, error=8.104%, time=63.2469s
+Early stopped at iteration 141 (no improvement for 100 rounds)
+[ch150] Trial 14: cost=7478.0, error=14.553%, time=62.1918s
+Early stopped at iteration 122 (no improvement for 100 rounds)
+[ch150] Trial 15: cost=7403.0, error=13.404%, time=57.8874s
+Early stopped at iteration 190 (no improvement for 100 rounds)
+[ch150] Trial 16: cost=7004.0, error=7.292%, time=104.0717s
+Early stopped at iteration 129 (no improvement for 100 rounds)
+[ch150] Trial 17: cost=7036.0, error=7.782%, time=73.8573s
+Early stopped at iteration 125 (no improvement for 100 rounds)
+[ch150] Trial 18: cost=7486.0, error=14.675%, time=64.6716s
+Early stopped at iteration 209 (no improvement for 100 rounds)
+[ch150] Trial 19: cost=7253.0, error=11.106%, time=76.0047s
+Early stopped at iteration 129 (no improvement for 100 rounds)
+[ch150] Trial 20: cost=7331.0, error=12.301%, time=39.8379s
